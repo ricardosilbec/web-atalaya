@@ -5,7 +5,7 @@
    Estado a 17 ago 2026:
    · WhatsApp POR LOCAL (confirmado 17 ago):
        Barranco → 981 591 998   ·   Tocache → 955 063 705
-       Tarapoto → usa el de Barranco EN TEMPORAL hasta que el cliente dé el suyo.
+       Tarapoto → 970 181 033
      Los CTA genéricos (hero, nav, pie) apuntan a Barranco por defecto.
    · Direcciones confirmadas. Horarios y Place IDs: PENDIENTES del cliente
    · Tres locales en DOS regiones: Lima (Barranco) y San Martín (Tocache y
@@ -78,8 +78,7 @@ export const LOCALES = [
     referencia: '',
     geo: { lat: null, lng: null },
     placeId: '',
-    whatsapp: '51981591998',         // TEMPORAL: es el de Barranco.
-                                     // PENDIENTE: número propio de Tarapoto.
+    whatsapp: '51970181033',         // confirmado 3 dic 2026
     horario: [],
     texto: '',
     fotos: [],

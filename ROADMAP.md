@@ -124,13 +124,13 @@ Estos datos no bloquean el código, pero **bloquean el lanzamiento**. Preséntal
 
 | Dato | Estado | Impacto si falta |
 |---|---|---|
-| **Número de WhatsApp de Tarapoto** | ❌ Falta | Usa el de Barranco en temporal. Un cliente de Tarapoto escribe a Lima. |
+| ~~Número de WhatsApp de Tarapoto~~ | ✅ **970 181 033** (3 dic) | Los tres locales tienen número propio. |
 | **Aprobación de las descripciones** | ❌ Falta | Las 40 descripciones las redactó Crouton Lab (`borrador: true` en `datos.js`). Describen la técnica, no el protocolo propio del salón. |
 | ~~Carta completa~~ | ✅ **Recibida 6 oct, recategorizada 3 dic** | 42 filas en 9 categorías: Color (5), Cortes y peinado (6), Alisados (2), Tratamientos capilares (5), Manos y pies (13), Faciales (1), Pestañas (1), Depilaciones (8), Maquillaje (1). |
 | **Servicios y precios de Faciales y Pestañas** | ❌ Falta | El salón las nombró como categorías pero no mandó ni servicios ni precios. Hoy muestran una fila de «Consultar». |
 | **¿Qué son «morena iluminada» y «balayage rubias»?** | ❌ Falta | ¿Servicios aparte, o el balayage de S/ 400 sobre base oscura y sobre base clara? |
 | ~~Precio de balayage~~ | ✅ **S/ 400** | Dentro del rango de mercado de Lima (S/ 300–550). |
-| ~~Números de WhatsApp~~ | ✅ **Parcial** | Barranco 981 591 998 (actualizado 6 oct) · Tocache 955 063 705 · Tarapoto pendiente. |
+| ~~Números de WhatsApp~~ | ✅ **Completo** | Barranco 981 591 998 · Tocache 955 063 705 · Tarapoto 970 181 033. |
 | ~~Direcciones de los locales~~ | ✅ **Recibidas 17 ago** | Barranco: Av. El Sol Este 827 · Tocache: Av. Bolognesi 630 · Tarapoto: Jr. Chápaja 450 |
 | **Place ID de Google Maps de cada local** | ❌ Falta | Ver §10.3 para cómo obtenerlo. |
 | **Horarios de atención por local** | ❌ Falta | Va en schema y en la ficha de cada local. |
@@ -1033,9 +1033,15 @@ Guía para pedirlas bien:
 ### 15.2-bis Las imágenes de balayage que SÍ se generaron (6 oct 2026)
 
 Se generaron **tres** imágenes con Higgsfield (modelo `soul_2`, 0,12 créditos
-cada una, ~0,4 créditos en total) a pedido explícito de Ricardo: clienta de
-espaldas dentro del salón, fondo desenfocado. Están en `assets/fotos/`,
-recortadas a 4:5, 1000×1250, WebP de 105–140 KB.
+cada una) a pedido explícito de Ricardo: clienta de espaldas dentro del salón,
+fondo desenfocado.
+
+**Sustituidas el 3 dic 2026.** Ricardo partió de una de esas tres, le pidió a
+Higgsfield que pusiera el logo real en el fondo desenfocado y generó cinco
+ángulos a 2048×2048. Esas son las que están hoy en `assets/fotos/` (4:5,
+1000×1250, WebP de 90–155 KB), y reproducen el local real: rótulo, pared de
+listones, estantería y lavacabezas. Los originales a 2048 y los ángulos que no
+se usaron están en `material/balayage-video/`, fuera del deploy.
 
 **Cómo están rotuladas, y por qué importa:** no aparecen en ningún sitio como
 «trabajos realizados en Atalaya». La sección de la página de balayage se llama
