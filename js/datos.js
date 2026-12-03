@@ -11,8 +11,8 @@
    · Tres locales en DOS regiones: Lima (Barranco) y San Martín (Tocache y
      Tarapoto). El negocio ya no es "un salón de Lima" — cuidado al escribir
      copy o metadatos que den por sentada una sola ciudad.
-   · Carta completa recibida 6 oct: Tratamientos, Manicure y pedicure,
-     Depilaciones y Maquillaje.
+   · 9 categorías (3 dic): Color, Cortes y peinado, Alisados, Tratamientos
+     capilares, Manos y pies, Faciales, Pestañas, Depilaciones, Maquillaje.
    · Precio de balayage: S/ 400 (confirmado 6 oct)
    · Fotos: PENDIENTES — todo se renderiza con marcadores de marca
    · Las descripciones con `borrador: true` las redactó Crouton Lab y
@@ -113,14 +113,31 @@ export function direccionCompleta(local) {
 
 export const SERVICIOS = [
   {
-    categoria: 'Tratamientos',
-    slug: 'tratamientos',
+    categoria: 'Color',
+    slug: 'color',
     destacada: true,
-    intro: 'Corte, color y tratamiento de cabello. La técnica se elige según tu punto de partida, no al revés.',
+    intro: 'Trabajo de color a mano alzada. La técnica se elige según tu punto de partida, no al revés.',
     items: [
       { nombre: 'Balayage', slug: 'balayage', estrella: true, precio: 400, desde: false,
         duracion: null, pagina: 'balayage.html', borrador: true,
         descripcion: 'Iluminación pintada a mano alzada, sin papel ni gorro. Deja una transición suave desde la raíz, así que crece sin marcar línea y aguanta meses sin retoque.' },
+      { nombre: 'Babylights', slug: 'babylights', precio: 350, desde: false, borrador: true,
+        nota: 'Confirmar nombre: llegó como "Babyligth".',
+        descripcion: 'Mechas muy finas que imitan el aclarado natural del sol. Efecto sutil.' },
+      { nombre: 'Mechas', slug: 'mechas', precio: 300, desde: false, borrador: true,
+        descripcion: 'Aclarado con papel desde la raíz. Marca más contraste que el balayage.' },
+      { nombre: 'Color completo', slug: 'color-completo', precio: 220, desde: false, borrador: true,
+        descripcion: 'Color de raíz a puntas, para cambiar de tono o cubrir canas.' },
+      { nombre: 'Color raíces', slug: 'color-raices', precio: 120, desde: false, borrador: true,
+        descripcion: 'Retoque de color solo en el crecimiento, para emparejarlo con el resto.' },
+    ],
+  },
+  {
+    categoria: 'Cortes y peinado',
+    slug: 'cortes-peinado',
+    destacada: false,
+    intro: '',
+    items: [
       { nombre: 'Corte dama', slug: 'corte-dama', precio: 50, desde: false, borrador: true,
         descripcion: 'Corte y acabado, definido según tu tipo de cabello y cómo lo llevas a diario.' },
       { nombre: 'Corte caballero', slug: 'corte-caballero', precio: 50, desde: false, borrador: true,
@@ -133,35 +150,42 @@ export const SERVICIOS = [
         descripcion: 'Ondas marcadas con tenaza. Peinado de salida, no permanente.' },
       { nombre: 'Peinados', slug: 'peinados', precio: 120, desde: true, borrador: true,
         descripcion: 'Recogidos y semirrecogidos para eventos. El precio depende de la complejidad.' },
-      { nombre: 'Color raíces', slug: 'color-raices', precio: 120, desde: false, borrador: true,
-        descripcion: 'Retoque de color solo en el crecimiento, para emparejarlo con el resto.' },
-      { nombre: 'Color completo', slug: 'color-completo', precio: 220, desde: false, borrador: true,
-        descripcion: 'Color de raíz a puntas, para cambiar de tono o cubrir canas.' },
-      { nombre: 'Mechas', slug: 'mechas', precio: 300, desde: false, borrador: true,
-        descripcion: 'Aclarado con papel desde la raíz. Marca más contraste que el balayage.' },
-      { nombre: 'Babylights', slug: 'babylights', precio: 350, desde: false, borrador: true,
-        nota: 'Confirmar nombre: llegó como "Babyligth".',
-        descripcion: 'Mechas muy finas que imitan el aclarado natural del sol. Efecto sutil.' },
+    ],
+  },
+  {
+    categoria: 'Alisados',
+    slug: 'alisados',
+    destacada: false,
+    intro: 'Los dos cambian la estructura del cabello. La diferencia está en cuánto dura y en qué tan reversible es.',
+    items: [
       { nombre: 'Alisado orgánico', slug: 'alisado-organico', precio: 350, desde: true, borrador: true,
         descripcion: 'Alisado sin formol. Reduce volumen y frizz durante varios meses.' },
       { nombre: 'Laceado japonés', slug: 'laceado-japones', precio: 600, desde: true, borrador: true,
         descripcion: 'Alisado permanente que reestructura el cabello. No se revierte con el lavado.' },
-      { nombre: 'Botox reparador', slug: 'botox-reparador', precio: 150, desde: false, borrador: true,
-        descripcion: 'Relleno capilar para cabello poroso o quebradizo.' },
+    ],
+  },
+  {
+    categoria: 'Tratamientos capilares',
+    slug: 'tratamientos-capilares',
+    destacada: false,
+    intro: '',
+    items: [
       { nombre: 'Botox plasma', slug: 'botox-plasma', precio: 220, desde: false, borrador: true,
         descripcion: 'Versión reforzada del botox capilar, con sellado térmico.' },
+      { nombre: 'Botox reparador', slug: 'botox-reparador', precio: 150, desde: false, borrador: true,
+        descripcion: 'Relleno capilar para cabello poroso o quebradizo.' },
       { nombre: "Tratamiento L'Oréal", slug: 'tratamiento-loreal', precio: 140, desde: false, borrador: true,
         descripcion: "Protocolo de hidratación profunda con la línea profesional de L'Oréal." },
       { nombre: 'Tratamiento Revlon', slug: 'tratamiento-revlon', precio: 100, desde: false, borrador: true,
         descripcion: 'Protocolo de hidratación con la línea profesional de Revlon.' },
       { nombre: 'Aplicación de ampolla', slug: 'ampolla', precio: 30, desde: true, borrador: true,
-        nota: 'ACLARAR: el cliente mandó dos precios (30 y 50) con el mismo nombre. Se muestra "desde S/ 30" hasta saber qué distingue a cada una.',
+        nota: 'ACLARAR: el cliente mandó dos precios (30 y 50) con el mismo nombre.',
         descripcion: 'Ampolla de tratamiento aplicada en cabina. Hay dos opciones según el producto.' },
     ],
   },
   {
-    categoria: 'Manicure y pedicure',
-    slug: 'manicure-pedicure',
+    categoria: 'Manos y pies',
+    slug: 'manos-y-pies',
     destacada: false,
     intro: 'El diseño se cotiza aparte, según complejidad.',
     items: [
@@ -180,11 +204,12 @@ export const SERVICIOS = [
         descripcion: 'Híbrido entre acrílico y gel. Más ligero que el acrílico y con más aguante que el gel solo.' },
       { nombre: 'Soft gel', slug: 'soft-gel', precio: 70, desde: false, borrador: true,
         descripcion: 'Tips preformados de gel blando, se adaptan a la uña y quedan finos.' },
-      { nombre: 'Acrílico', slug: 'acrilico', precio: 100, desde: true, borrador: true,
-        descripcion: 'Extensión en acrílico. El precio sube según el largo y la forma que elijas.' },
       { nombre: 'Baño de acrílico', slug: 'bano-acrilico', precio: 80, desde: false, borrador: true,
         descripcion: 'Capa de acrílico sobre la uña natural, sin extender el largo. Refuerza sin peso.' },
+      { nombre: 'Acrílico', slug: 'acrilico', precio: 100, desde: true, borrador: true,
+        descripcion: 'Extensión en acrílico. El precio sube según el largo y la forma que elijas.' },
       { nombre: 'Diseño', slug: 'diseno', precio: 10, desde: true, borrador: true,
+        adicional: true,   // se cobra por uña sobre otro servicio: fuera del "desde" de la categoría
         nota: 'Aclarar con el cliente: llegó como "desde 10 y 15 soles".',
         descripcion: 'Decoración por uña. El precio depende de la complejidad.' },
       { nombre: 'Pedicure', slug: 'pedicure', precio: 40, desde: false, borrador: true,
@@ -193,6 +218,30 @@ export const SERVICIOS = [
         descripcion: 'Pedicure completo con esmaltado en gel semipermanente.' },
       { nombre: 'Acripie', slug: 'acripie', precio: 80, desde: false, borrador: true,
         descripcion: 'Refuerzo en acrílico sobre la uña del pie. Para uñas quebradizas o muy cortas.' },
+    ],
+  },
+  {
+    categoria: 'Faciales',
+    slug: 'faciales',
+    destacada: false,
+    intro: '',
+    items: [
+      // PENDIENTE: el cliente nombró "Faciales" como categoría pero no mandó
+      // servicios ni precios. Se muestra una fila de consulta para no perder
+      // la conversión; sustituir por la lista real en cuanto llegue.
+      { nombre: 'Faciales', slug: 'faciales', precio: null, desde: false, borrador: true,
+        descripcion: '' },
+    ],
+  },
+  {
+    categoria: 'Pestañas',
+    slug: 'pestanas',
+    destacada: false,
+    intro: '',
+    items: [
+      // PENDIENTE: mismo caso que Faciales.
+      { nombre: 'Pestañas', slug: 'pestanas', precio: null, desde: false, borrador: true,
+        descripcion: '' },
     ],
   },
   {
@@ -231,8 +280,17 @@ export const SERVICIOS = [
   },
 ];
 
-/* Carta completa recibida del cliente el 6 oct 2026. Las descripciones las
-   redactó Crouton Lab (borrador: true) y faltan por aprobar. */
+/* Carta recibida el 6 oct 2026; recategorizada el 3 dic 2026 según la lista
+   que mandó el salón por WhatsApp (Alex Zolano, 23 oct). Esa lista nombraba
+   categorías que no existían (Faciales, Pestañas) y dejaba fuera la mitad del
+   catálogo con precio, así que se respetaron sus nombres de categoría y se
+   repartió todo lo demás sin perder ningún servicio.
+   Las descripciones las redactó Crouton Lab (borrador: true) y faltan por aprobar.
+
+   PENDIENTE del cliente:
+   · Servicios y precios de Faciales y Pestañas
+   · Si "morena iluminada" y "balayage rubias" son servicios aparte o son el
+     balayage de S/ 400 sobre base oscura y sobre base clara */
 
 export const EQUIPO = [];      // PENDIENTE
 export const PRODUCTOS = [];   // PENDIENTE — catálogo

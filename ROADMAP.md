@@ -126,7 +126,9 @@ Estos datos no bloquean el código, pero **bloquean el lanzamiento**. Preséntal
 |---|---|---|
 | **Número de WhatsApp de Tarapoto** | ❌ Falta | Usa el de Barranco en temporal. Un cliente de Tarapoto escribe a Lima. |
 | **Aprobación de las descripciones** | ❌ Falta | Las 40 descripciones las redactó Crouton Lab (`borrador: true` en `datos.js`). Describen la técnica, no el protocolo propio del salón. |
-| ~~Carta completa~~ | ✅ **Recibida 6 oct** | 40 servicios en 4 categorías: Tratamientos (18), Manicure y pedicure (13), Depilaciones (8), Maquillaje (1). |
+| ~~Carta completa~~ | ✅ **Recibida 6 oct, recategorizada 3 dic** | 42 filas en 9 categorías: Color (5), Cortes y peinado (6), Alisados (2), Tratamientos capilares (5), Manos y pies (13), Faciales (1), Pestañas (1), Depilaciones (8), Maquillaje (1). |
+| **Servicios y precios de Faciales y Pestañas** | ❌ Falta | El salón las nombró como categorías pero no mandó ni servicios ni precios. Hoy muestran una fila de «Consultar». |
+| **¿Qué son «morena iluminada» y «balayage rubias»?** | ❌ Falta | ¿Servicios aparte, o el balayage de S/ 400 sobre base oscura y sobre base clara? |
 | ~~Precio de balayage~~ | ✅ **S/ 400** | Dentro del rango de mercado de Lima (S/ 300–550). |
 | ~~Números de WhatsApp~~ | ✅ **Parcial** | Barranco 981 591 998 (actualizado 6 oct) · Tocache 955 063 705 · Tarapoto pendiente. |
 | ~~Direcciones de los locales~~ | ✅ **Recibidas 17 ago** | Barranco: Av. El Sol Este 827 · Tocache: Av. Bolognesi 630 · Tarapoto: Jr. Chápaja 450 |

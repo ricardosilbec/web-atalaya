@@ -103,9 +103,40 @@ function filaServicio(item) {
     </li>`;
 }
 
+/* Índice de categorías: lo que va en el home. La carta entera son 42 filas,
+   demasiado para una portada; aquí va una fila por categoría con su precio de
+   entrada y un enlace al ancla correspondiente de /servicios. */
+function pintarIndiceCategorias(cont) {
+  const fila = (c) => {
+    // Los añadidos (diseño por uña) no definen el precio de entrada de la
+    // categoría: "Manos y pies desde S/ 10" haría pensar en una manicure a 10.
+    const precios = c.items
+      .filter((i) => !i.adicional)
+      .map((i) => i.precio)
+      .filter((p) => p != null);
+    const desde = precios.length
+      ? `desde ${NEGOCIO.simbolo} ${Math.min(...precios)}`
+      : 'Consultar';
+    const n = c.items.length;
+    const cuenta = n === 1 ? '1 servicio' : `${n} servicios`;
+    return `
+      <li class="fila">
+        <div class="fila-cab">
+          <h3 class="fila-nom"><a class="enlace" href="servicios.html#cat-${c.slug}">${c.categoria}</a>${
+            c.destacada ? ' <span class="chip">Servicio estrella</span>' : ''}</h3>
+          <span class="fila-linea" aria-hidden="true"></span>
+          <span class="fila-precio num">${desde}</span>
+        </div>
+        <p class="fila-desc sec">${precios.length ? cuenta : 'Escríbenos y te pasamos el detalle'}</p>
+      </li>`;
+  };
+  cont.innerHTML = `<ul class="lista">${SERVICIOS.map(fila).join('')}</ul>`;
+}
+
 function pintarCarta() {
   const cont = $('[data-carta]');
   if (!cont) return;
+  if (cont.dataset.carta === 'indice') return pintarIndiceCategorias(cont);
   const soloDestacada = cont.dataset.carta === 'destacada';
   const cats = soloDestacada ? SERVICIOS.filter((c) => c.destacada) : SERVICIOS;
   cont.innerHTML = cats.map((c) => `
