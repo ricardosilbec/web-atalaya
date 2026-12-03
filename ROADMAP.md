@@ -38,6 +38,22 @@ Verificado por medición, no a ojo:
 - Enlaces `wa.me` correctos, en E.164 sin `+`, mensaje en primera persona y
   URL-encoded. **Escritos estáticamente en el HTML**, no inyectados por JS.
 
+**Huecos de foto eliminados (3 dic 2026).** El home tenía una sección
+«Trabajos · Hecho en Atalaya» con cuatro marcadores vacíos, y `/nosotros` una
+rejilla de cuatro retratos del equipo. Las dos se quitaron en vez de rellenarse:
+
+- La del home prometía en su propio texto «fotos reales de clientas reales».
+  Rellenarla con las imágenes generadas habría sido desmentir esa frase. La
+  galería de balayage ya enseña esas imágenes, rotuladas como referencia, así
+  que duplicarlas en el home no aportaba nada.
+- La de `/nosotros` no se puede rellenar de ninguna manera legítima: generar
+  caras y presentarlas como el equipo del salón es peor que una foto de stock.
+  La página pasó a cuatro bloques de hechos verificables (tres locales, precios
+  públicos, agenda por WhatsApp, cómo se decide el color).
+
+Cuando lleguen las fotos reales, las dos secciones se recuperan del historial
+de git: el componente `.galeria` y los estilos siguen en el CSS.
+
 **Siguiente paso de mayor valor: una página por ciudad.** Con las direcciones ya
 en mano, `/locales/barranco`, `/locales/tocache` y `/locales/tarapoto` son el
 activo SEO más rentable que queda (ver §12.2). **No se construyeron todavía a
